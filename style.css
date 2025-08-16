@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap');
+
+body {
+  background: radial-gradient(circle, #232526 0%, #1a1a1a 100%);
+  font-family: 'Orbitron', Arial, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dashboard {
+  background: #232526ef;
+  border-radius: 14px;
+  box-shadow: 0 8px 32px #ffea0033, 0 2px 7px #4d4d4d44;
+  padding: 48px 38px 32px 38px;
+  width: 420px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h1 {
+  color: #ffea00;
+  font-size: 2.4rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  margin-bottom: 28px;
+  text-align: center;
+  text-shadow: 0 2px 16px #1a1a1a44;
+}
+
+#origem-textual {
+  width: 100%;
+  min-height: 110px;
+  max-height: 230px;
+  padding: 17px;
+  border-radius: 10px;
+  border: 2px solid #ffea00bb;
+  background: #1a1a1ae6;
+  color: #ececec;
+  font-size: 1.05rem;
+  resize: vertical;
+  margin-bottom: 19px;
+  transition: border 0.2s;
+  box-shadow: 0 2px 8px #ffea0022;
+}
+#origem-textual::placeholder {
+  color: #fc0;
+}
+
+#botao-tokenizar {
+  background: linear-gradient(90deg, #ffea00 0%, #bdb76b 100%);
+  color: #232526;
+  border: none;
+  border-radius: 7px;
+  font-size: 1.13rem;
+  font-weight: 700;
+  padding: 14px 0;
+  margin-bottom: 22px;
+  width: 100%;
+  cursor: pointer;
+  box-shadow: 0 2px 6px #ffea0033;
+  transition: background 0.3s;
+  outline: none;
+}
+
+#botao-tokenizar:hover {
+  background: linear-gradient(90deg, #bdb76b 0%, #ffea00 100%);
+}
+
+#visor-tokens {
+  background: #292929;
+  color: #ffe100;
+  font-size: 1.22rem;
+  border-radius: 8px;
+  min-height: 42px;
+  width: 100%;
+  text-align: center;
+  padding: 14px 12px;
+  word-break: break-word;
+  box-shadow: 0 1px 6px #ffea0011;
+}
